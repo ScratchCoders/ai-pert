@@ -1,0 +1,50 @@
+{
+  "source": "PLACEHOLDER values for development only. Replace with the AIDev v5 Copilot fits from notebooks nb03 (paths) and nb04 (stop rule) before any release.",
+  "date": "2026-12-20",
+  "placeholder": true,
+  "hours_per_day": 8,
+  "types": {
+    "fix": {
+      "p": 0.55,
+      "agent": {"median": 1.0, "sigma": 0.9},
+      "fallback": {"median": 3.0, "sigma": 0.8},
+      "remaining_median_hours": [2, 4, 8, 14, 24, 36, 52, 72, 96]
+    },
+    "feature": {
+      "p": 0.45,
+      "agent": {"median": 1.5, "sigma": 0.9},
+      "fallback": {"median": 5.0, "sigma": 0.8},
+      "remaining_median_hours": [2, 4, 8, 14, 24, 36, 52, 72, 96]
+    },
+    "docs": {
+      "p": 0.7,
+      "agent": {"median": 0.5, "sigma": 0.8},
+      "fallback": {"median": 1.5, "sigma": 0.7},
+      "remaining_median_hours": [2, 4, 8, 14, 24, 36, 52, 72, 96]
+    },
+    "refactor": {
+      "p": 0.45,
+      "agent": {"median": 1.5, "sigma": 0.9},
+      "fallback": {"median": 4.0, "sigma": 0.8},
+      "remaining_median_hours": [2, 4, 8, 14, 24, 36, 52, 72, 96]
+    },
+    "test": {
+      "p": 0.6,
+      "agent": {"median": 1.0, "sigma": 0.8},
+      "fallback": {"median": 2.5, "sigma": 0.7},
+      "remaining_median_hours": [2, 4, 8, 14, 24, 36, 52, 72, 96]
+    },
+    "maintenance": {
+      "p": 0.6,
+      "agent": {"median": 0.5, "sigma": 0.9},
+      "fallback": {"median": 1.5, "sigma": 0.8},
+      "remaining_median_hours": [2, 4, 8, 14, 24, 36, 52, 72, 96]
+    },
+    "other": {
+      "p": 0.47,
+      "agent": {"median": 1.0, "sigma": 1.0},
+      "fallback": {"median": 3.0, "sigma": 0.9},
+      "remaining_median_hours": [2, 4, 8, 14, 24, 36, 52, 72, 96]
+    }
+  }
+}

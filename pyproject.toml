@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "aipert"
+version = "0.1.0.dev0"
+description = "AI-PERT: estimate and forecast software work when AI agents do part of it"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+authors = [{ name = "AI-PERT team" }]
+dependencies = ["numpy>=1.26"]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.40", "pandas>=2.2", "altair>=5"]
+
+[dependency-groups]
+dev = ["pytest>=8", "pytest-cov>=5", "ruff>=0.6"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/aipert"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=aipert --cov-report=term-missing --cov-fail-under=85"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
