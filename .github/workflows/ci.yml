@@ -18,7 +18,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install
-        run: uv pip install -e . pytest pytest-cov ruff
+        run: uv pip install -e ".[app]" pytest pytest-cov ruff
       - name: Lint
         run: ruff check .
       - name: Format
